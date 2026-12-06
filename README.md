@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**166** solved · 135 problems · 5 labs · 26 math · 0 intuition
+**167** solved · 135 problems · 5 labs · 26 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -188,6 +188,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-11-05 | [solution](math/0025-kl-divergence) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-24 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-10-29 | [solution](math/0026-maximum-likelihood-and-map) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-06 | [solution](intuition/how-spread-out-how-spread-out) |
 
 ---
 
