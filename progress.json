@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:50:35.956Z",
+  "generated_at": "2026-12-06T14:54:10.494Z",
   "items": {
     "problem:312": {
       "kind": "problem",
@@ -2158,6 +2158,19 @@
       "last_pushed_at": "2026-12-06T14:50:33.100Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1275": {
+      "kind": "problem",
+      "id": "1275",
+      "title": "Tensor Puzzle: First-Order Difference",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1275",
+      "path": "problems/1275-tensor-puzzle-first-order-difference",
+      "first_solved_at": "2026-12-06T14:54:06.992Z",
+      "last_pushed_at": "2026-12-06T14:54:06.992Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
