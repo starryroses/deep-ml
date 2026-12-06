@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:54:10.494Z",
+  "generated_at": "2026-12-06T14:56:37.627Z",
   "items": {
     "problem:312": {
       "kind": "problem",
@@ -2169,6 +2169,19 @@
       "path": "problems/1275-tensor-puzzle-first-order-difference",
       "first_solved_at": "2026-12-06T14:54:06.992Z",
       "last_pushed_at": "2026-12-06T14:54:06.992Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1274": {
+      "kind": "problem",
+      "id": "1274",
+      "title": "Tensor Puzzle: Cumulative Sum via Triangular Matmul",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1274",
+      "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
+      "first_solved_at": "2026-12-06T14:56:34.917Z",
+      "last_pushed_at": "2026-12-06T14:56:34.917Z",
       "language": "python",
       "lines": 9
     }
