@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**180** solved · 145 problems · 5 labs · 26 math · 4 intuition
+**181** solved · 145 problems · 5 labs · 26 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -205,6 +205,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-06 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-06 | [solution](intuition/how-spread-out-how-spread-out) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-06 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-06 | [solution](intuition/who-did-better-who-did-better) |
 
