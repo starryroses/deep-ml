@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**186** solved · 146 problems · 5 labs · 26 math · 9 intuition
+**187** solved · 146 problems · 5 labs · 26 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -211,6 +211,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-11 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-11 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-06 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-06 | [solution](intuition/who-did-better-who-did-better) |
 
