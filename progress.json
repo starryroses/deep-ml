@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:24:24.542Z",
+  "generated_at": "2026-12-12T08:36:09.556Z",
   "items": {
     "problem:312": {
       "kind": "problem",
@@ -2444,6 +2444,19 @@
       "last_pushed_at": "2026-12-12T08:24:20.069Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:2335": {
+      "kind": "problem",
+      "id": "2335",
+      "title": "Group by Month and Measure Days Between Dates",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2335",
+      "path": "problems/2335-group-by-month-and-measure-days-between-dates",
+      "first_solved_at": "2026-12-12T08:36:05.444Z",
+      "last_pushed_at": "2026-12-12T08:36:05.444Z",
+      "language": "sql",
+      "lines": 7
     }
   }
 }
