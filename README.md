@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**190** solved · 148 problems · 5 labs · 26 math · 11 intuition
+**191** solved · 149 problems · 5 labs · 26 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -89,6 +89,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-11-27 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-06 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-11-16 | [solution](problems/1106-top-n-with-limit) |
+| [Your First CTE: Aggregate in One Step, Use It in the Next](https://www.deep-ml.com/problems/2333) | easy | 2026-12-12 | [solution](problems/2333-your-first-cte-aggregate-in-one-step-use-it-in-the-next) |
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-11-16 | [solution](problems/1109-your-first-join) |
 | [Your First Subquery: Compare Each Row with an Overall Figure](https://www.deep-ml.com/problems/2332) | easy | 2026-12-12 | [solution](problems/2332-your-first-subquery-compare-each-row-with-an-overall-figure) |
 | [Adaptive KL-Penalized Reward Shaping for RLHF](https://www.deep-ml.com/problems/486) | medium | 2026-11-05 | [solution](problems/0486-adaptive-kl-penalized-reward-shaping-for-rlhf) |
