@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**194** solved · 152 problems · 5 labs · 26 math · 11 intuition
+**195** solved · 153 problems · 5 labs · 26 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-11-18 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-11-16 | [solution](problems/1107-count-rows-per-group) |
 | [COUNT(*), COUNT(column) and COALESCE on Missing Values](https://www.deep-ml.com/problems/2219) | easy | 2026-11-17 | [solution](problems/2219-count-count-column-and-coalesce-on-missing-values) |
+| [Customers Who Never Placed an Order](https://www.deep-ml.com/problems/1460) | easy | 2026-12-13 | [solution](problems/1460-customers-who-never-placed-an-order) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-11-22 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-11-22 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-10-12 | [solution](problems/0078-descriptive-statistics-calculator) |
